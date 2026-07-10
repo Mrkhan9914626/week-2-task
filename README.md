@@ -59,41 +59,6 @@ streamlit run app.py
 
 The app will open in your browser at `http://localhost:8501`
 
-## Deploy to Streamlit Cloud
-
-### Quick Deploy
-
-1. Fork this repository to your GitHub account
-
-2. Go to [share.streamlit.io](https://share.streamlit.io)
-
-3. Click "New app" and select your forked repository
-
-4. Set the main file path to `app.py`
-
-5. Click "Advanced settings" and add your secrets:
-```toml
-GEMINI_API_KEY = "your-gemini-api-key"
-TAVILY_API_KEY = "your-tavily-api-key"
-```
-
-6. Click "Deploy"
-
-### Detailed Steps
-
-1. **Get API Keys**:
-   - Gemini: Visit [Google AI Studio](https://makersuite.google.com/app/apikey)
-   - Tavily: Sign up at [tavily.com](https://tavily.com/)
-
-2. **Configure Secrets**:
-   - In Streamlit Cloud, go to your app settings
-   - Navigate to "Secrets" section
-   - Paste your keys in TOML format (see `.streamlit/secrets.toml.example`)
-
-3. **Deploy**:
-   - Streamlit Cloud will automatically detect `requirements.txt`
-   - The app will build and deploy in a few minutes
-
 ## Project Structure
 
 ```
