@@ -2,6 +2,8 @@
 
 A ReAct (Reason + Act) agent powered by Google Gemini 3.1 Flash Lite and Tavily Search, with a Streamlit interface for real-time reasoning visualization.
 
+**🌐 Live Demo:** https://week-2-task-iiahfzozvjypjguuzyaqpk.streamlit.app/
+
 ## Features
 
 - **Step-by-step reasoning**: Watch the agent think through problems in real-time
