@@ -4,6 +4,7 @@
 .context7.env
 *.env.local
 .mcp.json
+.streamlit/secrets.toml
 
 # Python
 __pycache__/
